@@ -501,7 +501,7 @@
             <?php endif; ?>
         <?php endif; ?>
 
-        <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('panel_financial')): ?>
+        <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('panel_financial')): ?>
             <li class="sidenav-item <?php echo e((request()->is('panel/financial') or request()->is('panel/financial/*')) ? 'sidenav-item-active' : ''); ?>">
                 <a class="d-flex align-items-center" data-toggle="collapse" href="#financialCollapse" role="button" aria-expanded="false" aria-controls="financialCollapse">
                 <span class="sidenav-item-icon mr-10">
@@ -563,7 +563,7 @@
                     </ul>
                 </div>
             </li>
-        <?php endif; ?>
+        <?php endif; ?> -->
 
         <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('panel_support')): ?>
             <li class="sidenav-item <?php echo e((request()->is('panel/support') or request()->is('panel/support/*')) ? 'sidenav-item-active' : ''); ?>">

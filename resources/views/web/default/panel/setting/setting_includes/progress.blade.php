@@ -25,10 +25,7 @@
             'icon' => 'experiences'
         ],
 
-        6 => [
-            'lang' => 'public.identity_and_financial',
-            'icon' => 'financial'
-        ]
+        
     ];
 
     if(!$user->isUser()) {

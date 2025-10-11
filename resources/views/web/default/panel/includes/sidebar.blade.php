@@ -501,7 +501,7 @@
             @endcan
         @endif
 
-        @can('panel_financial')
+        <!-- @can('panel_financial')
             <li class="sidenav-item {{ (request()->is('panel/financial') or request()->is('panel/financial/*')) ? 'sidenav-item-active' : '' }}">
                 <a class="d-flex align-items-center" data-toggle="collapse" href="#financialCollapse" role="button" aria-expanded="false" aria-controls="financialCollapse">
                 <span class="sidenav-item-icon mr-10">
@@ -563,7 +563,7 @@
                     </ul>
                 </div>
             </li>
-        @endcan
+        @endcan -->
 
         @can('panel_support')
             <li class="sidenav-item {{ (request()->is('panel/support') or request()->is('panel/support/*')) ? 'sidenav-item-active' : '' }}">
