@@ -95,7 +95,7 @@
                 </li>
             @endcan()
 
-            @can('admin_bundles')
+            <!-- @can('admin_bundles')
                 <li class="nav-item dropdown {{ (request()->is(getAdminPanelUrl('/bundles*', false)) and !request()->is(getAdminPanelUrl('/bundles/comments*', false))) ? 'active' : '' }}">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-cube"></i>
@@ -115,9 +115,9 @@
                         @endcan()
                     </ul>
                 </li>
-            @endcan()
+            @endcan() -->
 
-            @can('admin_upcoming_courses')
+            <!-- @can('admin_upcoming_courses')
                 <li class="nav-item dropdown {{ (request()->is(getAdminPanelUrl('/upcoming_courses*', false)) and !request()->is(getAdminPanelUrl('/upcoming_courses/comments*', false))) ? 'active' : '' }}">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-calendar"></i>
@@ -138,7 +138,7 @@
 
                     </ul>
                 </li>
-            @endcan()
+            @endcan() -->
 
             @can('admin_quizzes')
                 <li class="{{ (request()->is(getAdminPanelUrl('/quizzes*', false))) ? 'active' : '' }}">
@@ -192,14 +192,14 @@
                 </li>
             @endcan
 
-            @can('admin_webinar_assignments')
+            <!-- @can('admin_webinar_assignments')
                 <li class="{{ (request()->is(getAdminPanelUrl('/assignments', false))) ? 'active' : '' }}">
                     <a href="{{ getAdminPanelUrl() }}/assignments" class="nav-link">
                         <i class="fas fa-pen"></i>
                         <span>{{ trans('update.assignments') }}</span>
                     </a>
                 </li>
-            @endcan
+            @endcan -->
 
             @can('admin_course_question_forum_list')
                 <li class="{{ (request()->is(getAdminPanelUrl('/webinars/course_forums', false))) ? 'active' : '' }}">
@@ -790,7 +790,7 @@
                 <li class="menu-header">{{ trans('admin/main.content') }}</li>
             @endif
 
-            @can('admin_store')
+            <!-- @can('admin_store')
                 <li class="nav-item dropdown {{ (request()->is(getAdminPanelUrl('/store*', false)) or request()->is(getAdminPanelUrl('/comments/products*', false))) ? 'active' : '' }}">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-store-alt"></i>
@@ -883,7 +883,7 @@
                         @endcan
                     </ul>
                 </li>
-            @endcan
+            @endcan -->
 
             @can('admin_blog')
                 <li class="nav-item dropdown {{ (request()->is(getAdminPanelUrl('/blog*', false)) and !request()->is(getAdminPanelUrl('/blog/comments', false))) ? 'active' : '' }}">
@@ -1106,7 +1106,7 @@
                 </li>
             @endcan
 
-            @if($authUser->can('admin_documents') or
+            <!-- @if($authUser->can('admin_documents') or
                 $authUser->can('admin_sales_list') or
                 $authUser->can('admin_payouts') or
                 $authUser->can('admin_offline_payments_list') or
@@ -1115,9 +1115,9 @@
                 $authUser->can('admin_installments')
             )
                 <li class="menu-header">{{ trans('admin/main.financial') }}</li>
-            @endif
+            @endif -->
 
-            @can('admin_documents')
+            <!-- @can('admin_documents')
                 <li class="nav-item dropdown {{ (request()->is(getAdminPanelUrl('/financial/documents*', false))) ? 'active' : '' }}">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-file-invoice-dollar"></i>
@@ -1331,9 +1331,9 @@
 
                     </ul>
                 </li>
-            @endcan
+            @endcan -->
 
-            @if($authUser->can('admin_discount_codes') or
+            <!-- @if($authUser->can('admin_discount_codes') or
                 $authUser->can('admin_cart_discount') or
                 $authUser->can('admin_abandoned_cart') or
                 $authUser->can('admin_product_discount') or
@@ -1711,7 +1711,7 @@
 
                     </ul>
                 </li>
-            @endcan
+            @endcan -->
 
             @if($authUser->can('admin_settings'))
                 <li class="menu-header">{{ trans('admin/main.settings') }}</li>

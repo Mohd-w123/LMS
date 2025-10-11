@@ -94,7 +94,7 @@ return [
     'active_hours' => 'Active hours',
     'meeting_statistics' => 'Meeting statistics',
     'filter_meetings' => 'Filter meetings',
-    'meeting_list' => 'Meetings list',
+    'meeting_list' => 'Classes List',
     'meeting_requests_list' => 'Meeting requests list',
     'show_only_open_meetings' => 'Show only open meetings',
     'create_link' => 'Create link',
