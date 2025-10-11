@@ -97,7 +97,7 @@
                 </li>
             <?php endif; ?>
 
-            <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_bundles')): ?>
+            <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_bundles')): ?>
                 <li class="nav-item dropdown <?php echo e((request()->is(getAdminPanelUrl('/bundles*', false)) and !request()->is(getAdminPanelUrl('/bundles/comments*', false))) ? 'active' : ''); ?>">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-cube"></i>
@@ -117,9 +117,9 @@
                         <?php endif; ?>
                     </ul>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
-            <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_upcoming_courses')): ?>
+            <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_upcoming_courses')): ?>
                 <li class="nav-item dropdown <?php echo e((request()->is(getAdminPanelUrl('/upcoming_courses*', false)) and !request()->is(getAdminPanelUrl('/upcoming_courses/comments*', false))) ? 'active' : ''); ?>">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-calendar"></i>
@@ -140,7 +140,7 @@
 
                     </ul>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
             <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_quizzes')): ?>
                 <li class="<?php echo e((request()->is(getAdminPanelUrl('/quizzes*', false))) ? 'active' : ''); ?>">
@@ -194,14 +194,14 @@
                 </li>
             <?php endif; ?>
 
-            <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_webinar_assignments')): ?>
+            <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_webinar_assignments')): ?>
                 <li class="<?php echo e((request()->is(getAdminPanelUrl('/assignments', false))) ? 'active' : ''); ?>">
                     <a href="<?php echo e(getAdminPanelUrl()); ?>/assignments" class="nav-link">
                         <i class="fas fa-pen"></i>
                         <span><?php echo e(trans('update.assignments')); ?></span>
                     </a>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
             <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_course_question_forum_list')): ?>
                 <li class="<?php echo e((request()->is(getAdminPanelUrl('/webinars/course_forums', false))) ? 'active' : ''); ?>">
@@ -792,7 +792,7 @@
                 <li class="menu-header"><?php echo e(trans('admin/main.content')); ?></li>
             <?php endif; ?>
 
-            <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_store')): ?>
+            <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_store')): ?>
                 <li class="nav-item dropdown <?php echo e((request()->is(getAdminPanelUrl('/store*', false)) or request()->is(getAdminPanelUrl('/comments/products*', false))) ? 'active' : ''); ?>">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-store-alt"></i>
@@ -885,7 +885,7 @@
                         <?php endif; ?>
                     </ul>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
             <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_blog')): ?>
                 <li class="nav-item dropdown <?php echo e((request()->is(getAdminPanelUrl('/blog*', false)) and !request()->is(getAdminPanelUrl('/blog/comments', false))) ? 'active' : ''); ?>">
@@ -1108,7 +1108,7 @@
                 </li>
             <?php endif; ?>
 
-            <?php if($authUser->can('admin_documents') or
+            <!-- <?php if($authUser->can('admin_documents') or
                 $authUser->can('admin_sales_list') or
                 $authUser->can('admin_payouts') or
                 $authUser->can('admin_offline_payments_list') or
@@ -1117,9 +1117,9 @@
                 $authUser->can('admin_installments')
             ): ?>
                 <li class="menu-header"><?php echo e(trans('admin/main.financial')); ?></li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
-            <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_documents')): ?>
+            <!-- <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('admin_documents')): ?>
                 <li class="nav-item dropdown <?php echo e((request()->is(getAdminPanelUrl('/financial/documents*', false))) ? 'active' : ''); ?>">
                     <a href="#" class="nav-link has-dropdown" data-toggle="dropdown">
                         <i class="fas fa-file-invoice-dollar"></i>
@@ -1333,9 +1333,9 @@
 
                     </ul>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
-            <?php if($authUser->can('admin_discount_codes') or
+            <!-- <?php if($authUser->can('admin_discount_codes') or
                 $authUser->can('admin_cart_discount') or
                 $authUser->can('admin_abandoned_cart') or
                 $authUser->can('admin_product_discount') or
@@ -1713,7 +1713,7 @@
 
                     </ul>
                 </li>
-            <?php endif; ?>
+            <?php endif; ?> -->
 
             <?php if($authUser->can('admin_settings')): ?>
                 <li class="menu-header"><?php echo e(trans('admin/main.settings')); ?></li>

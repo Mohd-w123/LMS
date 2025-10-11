@@ -9,7 +9,7 @@ return [
     */
 
     'meeting_setting_page_title' => 'Meeting Setting',
-    'meeting_list_page_title' => 'Meetings List',
+    'meeting_list_page_title' => 'Classes List',
     'meeting_requests_page_title' => 'Meeting requests list',
 
     'dont_exist_time' => 'Time not exists',

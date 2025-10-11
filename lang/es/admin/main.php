@@ -1158,7 +1158,7 @@ return [
     'index' => 'Index',
     'no_index' => 'No Index',
   	'additional_pages_title' => 'Additional Pages',
-  	'meetings_list_title' => 'Meetings List',
+  	'meetings_list_title' => 'Classes List',
   	'consultants_list_title' => 'Consultants List',
   	'marketing_dashboard_title' => 'Marketing Dashboard',
   	'general_dashboard_title' => 'Dashboard',
