@@ -243,7 +243,7 @@
             <?php endif; ?>
         <?php endif; ?>
 
-        <?php if($authUser->isOrganization() or $authUser->isTeacher()): ?>
+        <!-- <?php if($authUser->isOrganization() or $authUser->isTeacher()): ?>
             <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('panel_bundles')): ?>
                 <li class="sidenav-item <?php echo e((request()->is('panel/bundles') or request()->is('panel/bundles/*')) ? 'sidenav-item-active' : ''); ?>">
                     <a class="d-flex align-items-center" data-toggle="collapse" href="#bundlesCollapse" role="button" aria-expanded="false" aria-controls="bundlesCollapse">
@@ -270,7 +270,7 @@
                     </div>
                 </li>
             <?php endif; ?>
-        <?php endif; ?>
+        <?php endif; ?> -->
 
         <?php if(getFeaturesSettings('webinar_assignment_status')): ?>
             <?php if (app(\Illuminate\Contracts\Auth\Access\Gate::class)->check('panel_assignments')): ?>

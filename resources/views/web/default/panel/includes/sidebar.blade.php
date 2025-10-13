@@ -243,7 +243,7 @@
             @endcan
         @endif
 
-        @if($authUser->isOrganization() or $authUser->isTeacher())
+        <!-- @if($authUser->isOrganization() or $authUser->isTeacher())
             @can('panel_bundles')
                 <li class="sidenav-item {{ (request()->is('panel/bundles') or request()->is('panel/bundles/*')) ? 'sidenav-item-active' : '' }}">
                     <a class="d-flex align-items-center" data-toggle="collapse" href="#bundlesCollapse" role="button" aria-expanded="false" aria-controls="bundlesCollapse">
@@ -270,7 +270,7 @@
                     </div>
                 </li>
             @endcan
-        @endif
+        @endif -->
 
         @if(getFeaturesSettings('webinar_assignment_status'))
             @can('panel_assignments')
